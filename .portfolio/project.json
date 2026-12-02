@@ -1,7 +1,7 @@
 {
   "title": "servite",
   "year": "2026",
-  "order": 75,
+  "order": 100,
   "summary": "website for the secular order of the servants of mary, a lay catholic fraternity: their story, saints and feast days on one long page, with a contact form that falls back to the visitor's own mail client so nothing is lost.",
   "outcome": "three pages, no cms, nothing to maintain",
   "stack": ["typescript", "next.js", "tailwind", "resend"],
